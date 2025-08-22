@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Design Canva en HTML</title>
+  <style>
+    /* Réinitialisation des marges et des paddings */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Corps du site */
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url('b.png'); /* Remplace 'ton_image_canva.jpg' par le nom de ton image */
+      background-size: cover;
+      background-position: center center;
+      background-attachment: fixed; /* Pour un effet de fond fixe */
+      height: 100vh; /* S'assurer que l'arrière-plan couvre toute la hauteur */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    /* Conteneur pour le contenu */
+    .container {
+      background-color: rgba(0, 0, 0, 0.5); /* Fond semi-transparent pour améliorer la lisibilité */
+      padding: 30px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 800px; /* Limite la largeur maximale */
+    }
+
+    h1 {
+      font-size: 3em; /* Taille du texte pour grand écran */
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background-color: #ff6f61;
+      color: white;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ff4b3a;
+    }
+
+    /* Media Queries pour rendre le design responsive */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2em; /* Taille du texte pour les écrans plus petits */
+      }
+
+      .container {
+        width: 90%;
+        padding: 20px;
+      }
+
+      .btn {
+        font-size: 1em;
+        padding: 10px 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.5em; /* Taille du texte pour les très petits écrans */
+      }
+
+      .container {
+        width: 95%;
+        padding: 15px;
+      }
+
+      .btn {
+        font-size: 0.9em;
+        padding: 10px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+ 
+
+</body>
+</html>
